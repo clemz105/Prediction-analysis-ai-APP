@@ -1,0 +1,83 @@
+.buildings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.buildings-title {
+  font-size: 1.75rem;
+  color: var(--dark);
+}
+
+.add-building-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.buildings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.building-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 1.5rem;
+  transition: var(--transition);
+  position: relative;
+}
+
+.building-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.building-name {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary);
+}
+
+.building-details {
+  margin-bottom: 1rem;
+}
+
+.building-detail {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.building-detail svg {
+  margin-right: 0.5rem;
+  color: var(--gray);
+}
+
+.building-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.building-action-btn {
+  padding: 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+}
+
+.building-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
